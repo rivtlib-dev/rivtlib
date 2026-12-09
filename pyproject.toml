@@ -1,8 +1,8 @@
 [project]
 name = "rivtlib"
-version = "1.0.0a20"
-description = "share and resuse calculation documents anywhere, anytime"
-authors = [{ name = "rodhholland", email = "openmodels.info@gmail.com" }]
+version = "1.0.0a21"
+description = "write and share calculation documents and sources"
+authors = [{ name = "rodhholland", email = "questions.commments@aseismic.systems" }]
 requires-python = ">=3.14"
 
 dependencies = [

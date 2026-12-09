@@ -1,115 +1,76 @@
 rivtlib
 ========
 
-.. code-block:: diff
+[1] rivtlib.py Overview
+--------------------------------
 
-    + NOTES:
-
-    + Run the example file in a rivt CodeSpace by following the steps outlined in Section 1.
-
-    + You will need to set up and log into your free GitHub account at https://github.com
-    + before you fork the repository and run the rivt CodeSpace example.    
-    + GitHub Codespaces is a free service for public repositories like rivt. You can also 
-    + run rivt in a local VSCode environment (see https://rivt.info for details).
-
-    - rivtlib is alpha software. Some features are not complete and the program has bugs.
-
-*rivt* is an open-source program for writing and assembling calculation
-documents with a focus on reuse. The large ecosystem of engineering calculation
-tools often requires organizing their output into a single, systematic project document.
-
-*rivt* is designed to write, assemble and link calculation documents and code
-into live, editable and organized *rivt files*  prior to publishing text, PDF or
-HTML *docs* or *reports*. *rivt markup* facilitates writing and converting any PDF or 
-text document to a live calculation document that can then be modified or 
-extended. Python knowledge is not required to use *rivt* but Python scientific 
-and engineering libraries increase its capabilities.
-For further details refer to the `rivt user manual <https://rivt.info>`__.
-
-The primary purpose of *rivt* is providing a stable *rivt file* format that
-can be shared, edited, and maintained as a live calculation file, and that 
-produces text, PDF and HTML engineering reports as output.  The table below 
-compares limitations in current software programs that *rivt* is designed 
-to address.
+.. _rivt: https://github.com/rivt-info/rivtStudio/releases/latest
+.. _rivtlib.py: https://pypi.org/project/rivtlib
+.. _rivtlib source: https://pypi.org/project/rivtlib/
+.. _Miniconda: https://www.anaconda.com/docs/getting-started/concepts/anaconda-or-miniconda#miniconda
+.. _VSCodium: https://vscodium.com/
 
 
-**Software Comparison (commercial programs in italics)**
+**rivt** is a standalone desktop program for writing and sharing engineering
+documents and their sources. Similar to Matlab and MathCad it processes text,
+images, tables, equations and functions into formatted output. **rivtlib** is
+the runtime library for **rivt**.
 
-============= ============ ========= ======== ========== =========== ========== ========= ============= ===========
-Program       Reprt [1]_   Ver [2]_  Txt [3]_  Priv [4]_ Units [5]_  Comp [6]_  C-P [7]_   Coll [8]_     Pub [9]_
-============= ============ ========= ======== ========== =========== ========== ========= ============= ===========
-*Matlab*         no           no         no     no        no           no         no        no            yes
-*Mathcad*        no           no         no     no        no           no         no        no            no
-*Mathematica*    no           no         no     no        no           no         no        no            yes
-*Cloud SaaS*    limited       no         no     no        no           no         yes      limited       limited
-*Excel*         limited       no         no     no        no           yes        no        yes           yes
-Jupyter          no           no         no     no        no           yes        yes       yes           yes
-Quarto           yes          yes        no     no        no           no         yes       yes           yes
-**rivt**        **yes**     **yes**   **yes**  **yes**    **yes**     **yes**    **yes**   **yes**       **yes**  
-============= ============ ========= ======== ========== =========== ========== ========= ============= ===========
+*rivt** processes a **rivt file** (.py) and its related sources. The output is a
+formatted text, PDF or HTML document (**doc**). **rivt** is distributed as an
+open source, cross-platform, portable zip file. 
 
+==================================================== ===========================
+`rivt-win64-m-mi-p.exe <https://rivtzip.dev>`_            Win64 distribution
+`rivt-macos-m-mi-p.tar.gz <https://rivtzip.dev>`_         macOS distribution
+`rivt-linux-m-mi-p.tar.gz <https://rivtzip.dev>`_         Linux distribution
+==================================================== ===========================
 
-.. [1] Report generation
-.. [2] Native git version control
-.. [3] Plain text input and output files
-.. [4] Syntax control of private/public sections
-.. [5] Calculation with dual units
-.. [6] Forward and backward compatibility
-.. [7] Cross-platform
-.. [8] Collaboration support
-.. [9] text, PDF and HTML documents from the same input file  
+It incorporates three open source components. 
 
+=======================   ======================================================
+`rivtlib.py`_                Python library, similar to the `Matlab runtime`_
+`Miniconda`_                 Python distribution with engineering libraries
+`VSCodium`_                  IDE with rivt profile and extensions
+=======================   ======================================================
 
-[1] Run a rivt file in a rivt CodeSpace
----------------------------------------
+A **rivt project** may contain **report** and **handbook folders**. A report
+folder produces a text, PDF or HTML report from one or more **rivt files**. A
+**hanbook folder** topically organizes rivt files for straightforward addition
+to **report folders**. Required prefixes and names are in brackets. Underscore
+folders and their content are generated by **rivt**. Multiple reports and
+handbooks may be included in a single project. See :ref:`here
+<complete-folders>` for the expanded folder structure.
 
-Set up or log into your free GitHub account at https://github.com. and return to this repository 
-at https://github.com/rivtlib-dev/rivtlib.
+.. code-block:: bash
 
-.. code-block:: diff
-
-    + When you fork or clone the rivtlib repository, you also get a devcontainer that 
-    + installs rivt and opens an example rivt file in a VSCode rivt environment. 
-    
-    Here are the steps to run the example rivt file in your CodeSpaces:
-
-    + 1. Find the Fork button in the upper right corner of the page and click it. 
-    +    This will create a copy of the repository in your own GitHub account.
-
-    + 2. Go to the forked repository in your GitHub account and click the green Code button.
-
-    + 3. In the Code menu, click the "Open with Codespaces" tab and then click the "New codespace" button.
-
-    + 4. Wait for the Codespace to be created and the VSCode environment to open.
-
-    + 5. The first time you do this it will take a few minutes to set up the environment. 
-    +    rivt is built with about 2 million lines of open-source code and it
-    +    takes a few minutes to install all dependencies. This is only done once.
-    +    When you start rivt CodeSpaces in the future, it will only take a few seconds to open.
-    
-    + 6. Eventually you will see some progress messages in the terminal. You will
-    +    also be prompted to give permission to install some VSCode extensions.
-    +    Granting permission and trust once will install all of them. You do this one time. 
-    +    You can rearrange the panels to your liking. Moving the terminal to the right
-    +    side with full vertical height is preferred for rivt. 
-    
-    + 7. Once the environment is set up you can open the example file rivt-example-01.py
-    +    from the explorer pane on the left. You may have to click the pages icon to open it. 
-    +    Run the file by clicking the triangle ▶ in the top right status bar. 
-    +    The output text will be displayed in the terminal and the txt, pdf or html
-    +    files will be written to their respective output folders, depending on | PUBLISH | settings. 
-        
-    - 8. It is best to set the doc type to "txt" in the | PUBLISH | command in the rv.D
-    -    method at the end of the example file to check that everything is working for the 
-    -    first few runs. The first run may take a minute or two as everything compiles for 
-    -    the first time. Subsequent runs take a couple of seconds. 
+    [rivt-]Project-Label/             project folder       
+         ├── .help/                        rivt help files
+         ├── .vscode/                      VSCodium settings (optional)
+         ├── .git                          git repository (optional)
+         ├── README.txt                    rivt-generated text report            
+         ├── [_rvpublic-Report-Label]/     rivt generated public project       
+         ├── [rvreport-]Report-Label/      report folder                    
+            ├── [_published]/                 rivt-generated docs and reports
+            ├── [_rstdocs]/                   rivt-generated rst files
+            ├── [_rvstor]/                    rivt-generated source files
+            ├── [rvsrc]/                      author provided source files
+            ├── [reportscript-]Label.py       report generating script
+            ├── [rv101-]filename1.py          rivt file
+            ├── [rv102-]filename2.py          rivt file       
+            └── [rv201-]filename3.py          rivt file     
+         └── [rvhandbk-]Book-Label/        handbook folder              
+               ├── [_pdfdocs]/               rivt-generated docs and report
+               ├── [_rstdocs]/               rivt-generated rst files
+               ├── [_rvstor]/                rivt-generated source files
+               ├── [bk1-]chapter name/       chapter folder                 
+               ├── [bk2-]chapter name/       chapter folder 
+               └── [bk3-]chapter name/       chapter folder
 
 
-See https://rivt.info for details on creating, editing and running rivt files.
 
-
-[2] rivt Modules - Summary
------------------------
+[2] rivtlib Modules - Summary
+--------------------------------
 
 ::
 
