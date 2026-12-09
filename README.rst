@@ -16,9 +16,10 @@ Python package and, together with dependendices, provides the runtime for
 
 **rivt** processes a **rivt file** (.py) and outputs a formatted text, PDF or
 HTML document (**doc**). It is distributed as an open source, cross-platform,
-portable zip file. See `https://rivt.info <https://rivt.info>`_ for more
-information.
+portable zip file. and incorporates three portable, open source components. See
+`https://rivt.info <https://rivt.info>`_ for more information.
 
+**rivt Distributions**
 
 ==================================================== ===========================
 `rivt-win64-m-mi-p.exe <https://rivtzip.dev>`_            Win64 distribution
@@ -26,8 +27,7 @@ information.
 `rivt-linux-m-mi-p.tar.gz <https://rivtzip.dev>`_         Linux distribution
 ==================================================== ===========================
 
-
-**rivt** incorporates three portable, open source components. 
+**rivt Components**
 
 =======================   ======================================================
 `rivtlib`_                   Python package, similar to the *Matlab* runtime
