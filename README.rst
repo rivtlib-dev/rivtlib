@@ -12,23 +12,28 @@ rivtlib
 documents and their sources. Similar to *Matlab* and *MathCad* it processes text,
 images, tables, equations and functions into formatted output. **rivtlib** is a
 Python package and, together with dependendices, provides the runtime for
-**rivt**.
+**rivt**. It is distributed under the MIT license. 
 
 **rivt** processes a **rivt file** (.py) and outputs a formatted text, PDF or
 HTML document (**doc**). It is distributed as an open source, cross-platform,
-portable zip file. *rivtlib* is distributed under the MIT license. See
-`https://rivt.info <https://rivt.info>`_ for more information.
+portable zip file. See `https://rivt.info <https://rivt.info>`_ for more
+information.
 
-==================================================== ===========================
-`rivt-win64-m-mi-p.exe <https://rivtzip.dev>`_            Win64 distribution
-`rivt-macos-m-mi-p.tar.gz <https://rivtzip.dev>`_         macOS distribution
-`rivt-linux-m-mi-p.tar.gz <https://rivtzip.dev>`_         Linux distribution
-==================================================== ===========================
+.. table:: 
+   :class: v-align-middle
+                       
 
-**rivt** incorporates three open source components. 
+    ==================================================== ===========================
+    `rivt-win64-m-mi-p.exe <https://rivtzip.dev>`_            Win64 distribution
+    `rivt-macos-m-mi-p.tar.gz <https://rivtzip.dev>`_         macOS distribution
+    `rivt-linux-m-mi-p.tar.gz <https://rivtzip.dev>`_         Linux distribution
+    ==================================================== ===========================
+
+
+**rivt** incorporates three portable, open source components. 
 
 =======================   ======================================================
-`rivtlib`_                   Python package, similar to the `Matlab runtime`_
+`rivtlib`_                   Python package, similar to the *Matlab* runtime
 `Miniconda`_                 Python distribution with engineering libraries
 `VSCodium`_                  IDE with rivt profile and extensions
 =======================   ======================================================
