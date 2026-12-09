@@ -56,16 +56,24 @@ from importlib.metadata import version
 from pathlib import Path
 
 import __main__
+
 import rivtlib.rvunits as rvunit
 from rivtlib import rvdoc, rvparse, rvshell, rvtext
 
-# parse command line arguments
-reptP = Path(os.getcwd())
-# print(f"Current working directory: {reptP}")
+# Get the current working directory as a Path object
+reptT = Path(sys.argv[0]).resolve()
+reptP = reptT.parent
+# print(main_file_path)
+#projP = os.getcwd()
+# Get the parent directory (one level up)
+# reptP = projP.parent
+print(f"Current working directory: {reptP}")
 try:
     rivtN = os.path.basename(__main__.__file__)
+    print(f"Rivt file name: {rivtN}")
 except AttributeError:
     rivtN = os.path.basename(__main__.__name__)
+    print(f"Rivt file name error: {rivtN}")
 
 if fnmatch.fnmatch(rivtN, "rv[A-Z0-9][0-9][0-9]-*.py"):
     pass
@@ -101,7 +109,7 @@ if reptP.name[0:9] == "rvhandbk-":
     storeP = Path(reptP.parent, "_rvstor")
     txtdocsP = Path(pubdocP, "_txtdocs")
     pdfpubP = Path(pubdocP, "_pdfdocs")
-    logsP = Path(storeP, "logs")
+    logsP = Path(storeP, "log")
     errlogN = docnumS + "log.txt"
     errlogT = Path(logsP, errlogN)
     bakT = Path(logsP, bakN)
@@ -119,9 +127,9 @@ elif reptP.name[0:9] == "rvreport-":
     pdfpubP = Path(pubdocP, "pdfdocs")
     txtdocsP = Path(pubdocP, "txtdocs")
     errlogN = docnumS + "log.txt"
-    logsP = Path(storeP, "logs")
+    logsP = Path(storeP, "log")
     dataP = Path(storeP, "data")
-    scriptsP = Path(storeP, "scripts")
+    scriptsP = Path(storeP, "script")
     errlogT = Path(logsP, errlogN)
     bakT = Path(logsP, bakN)
     rivtT = Path(reptP, rivtN)

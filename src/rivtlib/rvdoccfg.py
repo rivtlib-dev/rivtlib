@@ -109,12 +109,13 @@ favicons = [
 # More than one author : \\r'Guido van Rossum\\Fred L. Drake, Jr., editor'
 pdf_documents = [("{self.rvbaseS}", "{self.rvbaseS}", "{self.doctitleS}", 
             "{self.authorS}")]
-# A colon-separated list of folders to search for fonts.
-pdf_font_path = ["_rstdocs/_static/fonts","../_rstdocs/_static/fonts/" ]
+# A comma-separated list of folders to search for fonts.
+CONF_DIR = os.path.dirname(os.path.abspath(__file__))
+pdf_font_path = [os.path.join(CONF_DIR, "_static", "fonts")]
 # A list of folders to search for stylesheets.
-pdf_style_path = ["_rstdocs","../_rstdocs"]
+pdf_style_path = [CONF_DIR]
 # A comma-separated list of custom stylesheets.
-pdf_stylesheets = ["rivtstyle.yaml"]
+pdf_stylesheets = ["sphinx", "rivtstyle"]
 # If false, no coverpage is generated.
 pdf_use_coverpage = False
 # Name of the cover page template to use

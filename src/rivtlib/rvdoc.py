@@ -12,10 +12,9 @@ import warnings
 from datetime import datetime
 from pathlib import Path
 
+import __main__
 import rvdoccfg as rvd
 from fastcore.utils import store_attr
-
-import __main__
 
 
 class Cmdp:
@@ -268,12 +267,12 @@ class Cmdp:
         rvdocT = str(Path(self.reptPubP, "pdfdocs", rvdocS))
         parts = Path(rvdocT).parts[-4:-1]  # Take last 3 segments
         short_p = ".../" + "/".join(parts)
-
-        pdfcmdS = f"python -m sphinx -a -E -b pdf -D root_doc={self.fD['rbaseS']} {self.fD['rstdocsP']!s} {self.fD['pdfpubP']} \n"
+        pdfcmdS = f"python -m sphinx -a -E -b pdf -D root_doc={self.fD['rbaseS']} {self.fD['rstdocsP']!s} {self.fD['pdfpubP']}"
         try:
             result = subprocess.run(pdfcmdS, shell=True, check=True)
         except subprocess.CalledProcessError as e:
             result = f"[Error executing script]: {e}"
+            print("\n")
             print("\033[32m------------ | \033[0m", result)
         return (
             f"\n\033[32mPDF doc written to --------------- | \033[0m{short_p}"

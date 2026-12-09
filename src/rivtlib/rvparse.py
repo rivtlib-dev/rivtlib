@@ -11,10 +11,9 @@ import warnings
 from io import StringIO
 from pathlib import Path
 
+import __main__
 import tabulate
 from fastcore.utils import store_attr
-
-import __main__
 
 from . import rvcmd, rvtag
 
@@ -136,8 +135,8 @@ class Rst:
         head1S = snumrS + " | " + sectitleS
         bordrS = lD["widthI"] * "-" + "\n"
         bordrdS = lD["widthI"] * "=" + "\n"
-        bordr1S = lD["widthI"] * "=" + "]\n"
-        bordr2S = lD["widthI"] * "." + "]\n"
+        bordr1S = lD["widthI"] * "=" + "\n"
+        bordr2S = lD["widthI"] * "." + "\n"
         if secnumI == 1:
             bordrS = bordrdS
         file_path = str(fD["rivtT"])  # insert interactive link in terminal

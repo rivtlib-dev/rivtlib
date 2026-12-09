@@ -1041,10 +1041,10 @@ class Cmd:
         # print(f"{readL=}")
         fuS = self.fileS
         if self.lD["reptflagS"] == "chapter":
-            insP = Path(self.fD["reptP"], "scripts", self.fileS)
+            insP = Path(self.fD["reptP"], "script", self.fileS)
             inspS = str(insP.as_posix())
         else:
-            insP = Path(self.fD["reptP"], "rvsrc", "scripts", self.fileS)
+            insP = Path(self.fD["reptP"], "rvsrc", "script", self.fileS)
             inspS = str(insP.as_posix())
         tnumI = int(self.lD["tableI"])
         self.lD["tableI"] = tnumI + 1
