@@ -19,15 +19,12 @@ HTML document (**doc**). It is distributed as an open source, cross-platform,
 portable zip file. See `https://rivt.info <https://rivt.info>`_ for more
 information.
 
-.. table:: 
-   :class: v-align-middle
-                       
 
-    ==================================================== ===========================
-    `rivt-win64-m-mi-p.exe <https://rivtzip.dev>`_            Win64 distribution
-    `rivt-macos-m-mi-p.tar.gz <https://rivtzip.dev>`_         macOS distribution
-    `rivt-linux-m-mi-p.tar.gz <https://rivtzip.dev>`_         Linux distribution
-    ==================================================== ===========================
+==================================================== ===========================
+`rivt-win64-m-mi-p.exe <https://rivtzip.dev>`_            Win64 distribution
+`rivt-macos-m-mi-p.tar.gz <https://rivtzip.dev>`_         macOS distribution
+`rivt-linux-m-mi-p.tar.gz <https://rivtzip.dev>`_         Linux distribution
+==================================================== ===========================
 
 
 **rivt** incorporates three portable, open source components. 
