@@ -9,15 +9,15 @@ rivtlib
 
 
 **rivt** is a standalone desktop program for writing and sharing engineering
-documents and their sources. Similar to *Matlab* and *MathCad* it processes text,
-images, tables, equations and functions into formatted output. **rivtlib** is a
-Python package and, together with dependendices, provides the runtime for
-**rivt**. It is distributed under the MIT license. 
-
-**rivt** processes a **rivt file** (.py) and outputs a formatted text, PDF or
-HTML document (**doc**). It is distributed as an open source, cross-platform,
+documents and their sources. Similar to *Matlab* and *MathCad* it processes
+text, images, tables, equations and functions into formatted output. It
+processes a **rivt file** (.py) and outputs a formatted text, PDF or HTML
+document (**doc**). It is distributed as an open source, cross-platform,
 portable zip file. and incorporates three portable, open source components. See
 `https://rivt.info <https://rivt.info>`_ for more information.
+
+**rivtlib** is a Python package that, together with dependendices, provides the
+runtime for **rivt**. It is distributed under the MIT license. 
 
 **rivt Distributions**
 
