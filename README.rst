@@ -46,7 +46,7 @@ included in a single project.
 
 **rivt Project Folder**
 
-.. code-block:: bash
+.. code-block:: text
 
     [rivt-]Project-Label/             project folder       
          ├── .help/                        rivt help files
