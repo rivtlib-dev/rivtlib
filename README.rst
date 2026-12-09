@@ -1,8 +1,5 @@
 rivtlib
-========
-
-[1] rivtlib.py Overview
---------------------------------
+==========
 
 .. _rivt: https://github.com/rivt-info/rivtStudio/releases/latest
 .. _rivtlib.py: https://pypi.org/project/rivtlib
@@ -13,12 +10,14 @@ rivtlib
 
 **rivt** is a standalone desktop program for writing and sharing engineering
 documents and their sources. Similar to Matlab and MathCad it processes text,
-images, tables, equations and functions into formatted output. **rivtlib** is
-the runtime library for **rivt**.
+images, tables, equations and functions into formatted output. **rivtlib** is a
+Python package and, together with dependendices, provides the runtime for
+**rivt**.
 
-*rivt** processes a **rivt file** (.py) and its related sources. The output is a
-formatted text, PDF or HTML document (**doc**). **rivt** is distributed as an
-open source, cross-platform, portable zip file. 
+**rivt** processes a **rivt file** (.py) and its related sources. The output is
+a formatted text, PDF or HTML document (**doc**). **rivt** is distributed as an
+open source, cross-platform, portable zip file. See 
+`https://rivt.info <https://rivt.info>`_ for more information.
 
 ==================================================== ===========================
 `rivt-win64-m-mi-p.exe <https://rivtzip.dev>`_            Win64 distribution
@@ -26,10 +25,10 @@ open source, cross-platform, portable zip file.
 `rivt-linux-m-mi-p.tar.gz <https://rivtzip.dev>`_         Linux distribution
 ==================================================== ===========================
 
-It incorporates three open source components. 
+**rivt** incorporates three open source components. 
 
 =======================   ======================================================
-`rivtlib.py`_                Python library, similar to the `Matlab runtime`_
+`rivtlib`_                   Python package, similar to the `Matlab runtime`_
 `Miniconda`_                 Python distribution with engineering libraries
 `VSCodium`_                  IDE with rivt profile and extensions
 =======================   ======================================================
