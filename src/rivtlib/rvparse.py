@@ -149,7 +149,7 @@ class Rst:
             stxtS = sutfS = "\n"
         else:
             sutfS = "\n" + headS + "\n" + bordrS
-            stxtS = "\n" + bordr2S + "\n" + headS + "\n" + bordr1S
+            stxtS = "\n" + headS + "\n" + bordr1S
             srstS += slinkS + head1S + "\n" + bordrS
             srstS = transS + newpageS + srstS
         print(sutfS)  # STDOUT section header

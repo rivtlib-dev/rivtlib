@@ -14,7 +14,6 @@
     "workbench.editor.tabSizing": "shrink",
     "terminal.integrated.fontSize": 14,
     "terminal.integrated.defaultProfile.windows": "Command Prompt",
-    "vsicons.dontShowNewVersionMessage": true,
     "fsdeploy.deployOnSave": true,
     "fsdeploy.deployWorkspaceOnSave": false,
     "fsdeploy.nodes": [
