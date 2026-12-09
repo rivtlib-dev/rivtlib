@@ -72,7 +72,7 @@ handbooks may be included in a single project. See :ref:`here
 
 
 
-[2] rivtlib Modules - Summary
+rivtlib Modules - Summary
 --------------------------------
 
 ::
