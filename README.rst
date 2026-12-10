@@ -1,9 +1,8 @@
 rivtlib
 ==========
 
-.. _rivt: https://github.com/rivt-info/rivtStudio/releases/latest
-.. _rivtlib.py: https://pypi.org/project/rivtlib
-.. _rivtlib source: https://pypi.org/project/rivtlib/
+.. _rivtlib: https://pypi.org/project/rivtlib
+.. _rivtlib source: https://github.com/rivt-info/rivtStudio/releases/latest
 .. _Miniconda: https://www.anaconda.com/docs/getting-started/concepts/anaconda-or-miniconda#miniconda
 .. _VSCodium: https://vscodium.com/
 
@@ -11,7 +10,7 @@ rivtlib
 **rivt** is a standalone desktop program for writing and sharing engineering
 documents and their sources. Similar to *Matlab* and *MathCad* it processes
 text, images, tables, equations and functions into formatted output. It
-processes a **rivt file** (.py) and outputs a formatted text, PDF or HTML
+processes a **rivt file** (.py) and outputs a text, PDF or HTML
 document (**doc**). It is distributed as an open source, cross-platform,
 portable zip file. and incorporates three portable, open source components. See
 `https://rivt.info <https://rivt.info>`_ for more information.
@@ -31,6 +30,7 @@ runtime for **rivt**. It is distributed under the MIT license.
 
 =======================   ======================================================
 `rivtlib`_                   Python package, similar to the *Matlab* runtime
+`rivtlib source`_            Source code onGitHub
 `Miniconda`_                 Python distribution with engineering libraries
 `VSCodium`_                  IDE with rivt profile and extensions
 =======================   ======================================================

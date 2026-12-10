@@ -127,7 +127,7 @@ in3 = new_unit("in3", inch**3, "cubic inches")
 in4 = new_unit("in4", inch**4, "inches to fourth")
 # pressure
 lbf_ft2 = new_unit("lbf_ft2", lbf / ft**2, "pounds per square foot")
-lbf_ft2 = new_unit("lbf_in2", lbf / inch**2, "pounds per square inch")
+lbf_in2 = new_unit("lbf_in2", lbf / inch**2, "pounds per square inch")
 kip_ft2 = new_unit("kip_ft2", kips / ft**2, "kips per square foot")
 kip_in2 = new_unit("kip_in2", kips / inch**2, "kips per square inch")
 # density
